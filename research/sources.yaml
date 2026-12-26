@@ -1,0 +1,310 @@
+reviewed_on: "2026-12-26"
+sources:
+  - repo: blader/humanizer
+    url: https://github.com/blader/humanizer
+    commit: 772ddef05eaca885ea74a24eb3ff56c96a200a3b
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-20T08:47:45+09:00"
+    reviewed_paths: [skills/humanizer/SKILL.md, tests/edits.md, LICENSE]
+    review: Read the full skill's frontmatter and opening sections, the MIT license, and its edits fixture.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 3}
+    decision: adapt
+    reason: Adapt the prose-editing safeguards and pattern checks into core/humanizer; retain source facts, quotes, and intent.
+    copyright: Copyright (c) 2025 Siqi Chen
+    changes: ""
+    assets: [{to: core/humanizer, path: skills/humanizer}]
+
+  - repo: obra/superpowers
+    url: https://github.com/obra/superpowers
+    commit: 522986dabe61efd8bee711a6ffe30df679cf6195
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-11T16:00:15-08:00"
+    reviewed_paths: [skills/writing-plans/SKILL.md, skills/test-driven-development/SKILL.md, skills/systematic-debugging/SKILL.md, skills/requesting-code-review/SKILL.md, LICENSE]
+    review: Read plan, TDD, debugging, and code-review assets and the MIT license; no upstream scripts were run.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 2, portability: 2}
+    decision: adapt
+    reason: Adapt planning, TDD, debugging, and review steps; remove tool-specific orchestration requirements and add toolkit evals.
+    copyright: Copyright (c) 2025 Jesse Vincent
+    changes: "Cross references renamed to skills in this toolkit, and \"your human partner\" changed to \"the user\"."
+    assets:
+      - {to: core/verification-before-completion, path: skills/verification-before-completion}
+      - {to: developer/receiving-code-review, path: skills/receiving-code-review}
+      - {to: developer/systematic-debugging, path: skills/systematic-debugging}
+      - {to: developer/test-driven-development, path: skills/test-driven-development}
+      - {to: developer/using-git-worktrees, path: skills/using-git-worktrees}
+      - {to: developer/writing-plans, path: skills/writing-plans}
+
+  - repo: addyosmani/agent-skills
+    url: https://github.com/addyosmani/agent-skills
+    commit: 702dac3bb2282d8c88c003acb15070e21331cd08
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-22T14:03:08-08:00"
+    reviewed_paths: [skills/documentation-and-adrs/SKILL.md, skills/source-driven-development/SKILL.md, evals/README.md, evals/cases/planning-and-task-breakdown.json, LICENSE]
+    review: Read ADR guidance, a developer workflow, eval documentation/case structure, and the MIT license.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 2, portability: 2}
+    decision: adapt
+    reason: Adapt engineering lifecycle assets and portable eval organization; retain the MIT notice and identify changes in copied skills.
+    copyright: Copyright (c) 2025 Addy Osmani
+    changes: "Cross references renamed to skills in this toolkit."
+    assets:
+      - {to: ai-engineering/context-engineering, path: skills/context-engineering}
+      - {to: architecture/api-and-interface-design, path: skills/api-and-interface-design}
+      - {to: architecture/deprecation-and-migration, path: skills/deprecation-and-migration}
+      - {to: core/source-driven-development, path: skills/source-driven-development}
+      - {to: developer/code-review-and-quality, path: skills/code-review-and-quality}
+      - {to: developer/code-simplification, path: skills/code-simplification}
+      - {to: developer/incremental-implementation, path: skills/incremental-implementation}
+      - {to: developer/performance-optimization, path: skills/performance-optimization}
+      - {to: developer/security-and-hardening, path: skills/security-and-hardening}
+      - {to: developer/spec-driven-development, path: skills/spec-driven-development}
+      - {to: platform/ci-cd-and-automation, path: skills/ci-cd-and-automation}
+      - {to: platform/observability-and-instrumentation, path: skills/observability-and-instrumentation}
+      - {to: platform/shipping-and-launch, path: skills/shipping-and-launch}
+      - {to: principal/doubt-driven-development, path: skills/doubt-driven-development}
+
+  - repo: dnakhla/fde-kit
+    url: https://github.com/dnakhla/fde-kit
+    commit: 4599e5db0e335006e8b35978f0acc90fa94b9bcb
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-07T09:54:44-05:00"
+    reviewed_paths: [skills/discovery/SKILL.md, LICENSE]
+    review: Verified the pinned commit, root MIT text, and discovery workflow. Remaining copied skills retain path and commit metadata.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 2, portability: 2}
+    decision: adapt
+    reason: Adapt customer discovery and delivery workflows for this pack's file-based handoff contract.
+    copyright: Copyright (c) 2026 Daniel Nakhla
+    changes: "Evidence link points to the upstream repo."
+    assets:
+      - {to: ai-engineering/agent-instructions, path: skills/agent-instructions}
+      - {to: architecture/arch-diagram, path: skills/arch-diagram}
+      - {to: architecture/design-doc, path: skills/design-doc}
+      - {to: field-engineering/discovery, path: skills/discovery}
+      - {to: field-engineering/estimate, path: skills/estimate}
+      - {to: field-engineering/handover, path: skills/handover}
+      - {to: field-engineering/readout, path: skills/readout}
+      - {to: field-engineering/scope-change, path: skills/scope-change}
+      - {to: field-engineering/scope-engagement, path: skills/scope-engagement}
+      - {to: field-engineering/status-report, path: skills/status-report}
+      - {to: field-engineering/task-spec, path: skills/task-spec}
+      - {to: field-engineering/work-breakdown, path: skills/work-breakdown}
+
+  - repo: anotb/forward-deployed
+    url: https://github.com/anotb/forward-deployed
+    commit: c96afab80a4f8b6cb62d2993931d0e7fefe8e377
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-11-22T19:33:09-05:00"
+    reviewed_paths: [plugin/skills/enterprise-integration/SKILL.md, LICENSE, plugin/LICENSE]
+    review: Verified the pinned commit and both MIT files; read the enterprise-integration workflow and its business-action boundaries.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 2}
+    decision: adapt
+    reason: Adapt field-productization and integration material; preserve its MIT notices and customer-data boundary.
+    copyright: Copyright (c) 2026 Rahil Banthia
+    changes: ""
+    assets:
+      - {to: field-engineering/adoption-and-scale, path: plugin/skills/adoption-and-scale}
+      - {to: field-engineering/enterprise-integration, path: plugin/skills/enterprise-integration}
+      - {to: field-engineering/field-productization, path: plugin/skills/field-productization}
+      - {to: field-engineering/value-case, path: plugin/skills/value-case}
+
+  - repo: shahabajsk/fde-skills
+    url: https://github.com/shahabajsk/fde-skills
+    commit: 6a8172d0394ea05937154c3d4f11369634274b86
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-22T12:02:06+05:30"
+    reviewed_paths: [skills/rollout-runbook/SKILL.md, LICENSE]
+    review: Verified the pinned commit and root MIT text; read the staged rollout skill and its gates.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 2}
+    decision: adapt
+    reason: Adapt rollout and eval skills with explicit evidence gates; remove unsupported universal thresholds from examples where needed.
+    copyright: Copyright (c) 2026 Shahabaj Sheikh
+    changes: ""
+    assets:
+      - {to: ai-engineering/agent-incident-review, path: skills/agent-incident-review}
+      - {to: ai-engineering/eval-harness, path: skills/eval-harness}
+      - {to: ai-engineering/unattended-readiness, path: skills/unattended-readiness}
+      - {to: field-engineering/regulated-readiness, path: skills/regulated-readiness}
+      - {to: field-engineering/rollout-runbook, path: skills/rollout-runbook}
+
+  - repo: suboss87/fdeops
+    url: https://github.com/suboss87/fdeops
+    commit: 891ee315777bec493ff195bd823c4ca606883c3e
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-26T16:50:09+05:30"
+    reviewed_paths: [skills/demo-prep/SKILL.md, LICENSE]
+    review: Verified the pinned commit and MIT text; read the standalone demo-prep workflow and confirmed its adapted skill no longer needs the upstream CLI.
+    scores: {fit: 3, instruction_quality: 2, maintenance: 3, license: 3, safety: 2, portability: 2}
+    decision: adapt
+    reason: Reworked demo preparation so it uses only user-supplied context and needs no engagement CLI or private record files.
+    copyright: Copyright (c) 2026 Subash Natarajan
+    changes: "demo-prep rewritten to work without the fde command or its record files."
+    manual: [{to: field-engineering/demo-prep, path: skills/demo-prep}]
+
+  - repo: ai-evals-course/evals-skills
+    url: https://github.com/ai-evals-course/evals-skills
+    commit: 80d5f7b0127c7572ed9e9339937adbfd7240ffeb
+    license: Apache-2.0
+    license_file: LICENSE
+    last_commit: "2026-09-24T11:21:08-07:00"
+    reviewed_paths: [skills/error-discovery/SKILL.md, skills/eval-audit/SKILL.md, LICENSE]
+    review: Verified the pinned commit and Apache-2.0 license; read error-discovery and eval-audit workflows.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 2, portability: 2}
+    decision: adapt
+    reason: Adapt evaluation workflows and case organization; retain Apache license text and source attribution.
+    copyright: Hamel Husain and Shreya Shankar (maintainers named in the README)
+    changes: "The error-discovery description now says when to use the skill."
+    assets:
+      - {to: ai-engineering/build-review-interface, path: skills/build-review-interface}
+      - to: ai-engineering/error-discovery
+        path: skills/error-discovery
+        description: Run error analysis on an AI output or trace dataset when failures are unclear. Use when the user wants to discover, sample, and organize failure modes before writing eval cases. Build a review UI, monitor annotations, and prioritize representative errors.
+      - {to: ai-engineering/eval-audit, path: skills/eval-audit}
+      - {to: ai-engineering/evaluate-rag, path: skills/evaluate-rag}
+      - {to: ai-engineering/generate-synthetic-data, path: skills/generate-synthetic-data}
+      - {to: ai-engineering/validate-evaluator, path: skills/validate-evaluator}
+      - {to: ai-engineering/write-code-eval, path: skills/write-code-eval}
+      - {to: ai-engineering/write-judge-prompt, path: skills/write-judge-prompt}
+
+  - repo: anthropics/skills
+    url: https://github.com/anthropics/skills
+    commit: 719bc4d770751e89b8937629f83a2f87bcdef070
+    license: Apache-2.0
+    license_file: skills/mcp-builder/LICENSE.txt
+    last_commit: "2026-12-22T19:49:57+00:00"
+    reviewed_paths: [skills/mcp-builder/SKILL.md, skills/mcp-builder/LICENSE.txt]
+    review: Verified the per-folder Apache license and read the MCP builder skill; no scripts were run.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 2, portability: 2}
+    decision: adapt
+    reason: Adapt the licensed MCP builder, keep its Apache license, and re-check protocol details against current official MCP docs.
+    copyright: Anthropic, PBC (repository owner)
+    changes: ""
+    assets: [{to: ai-engineering/mcp-builder, path: skills/mcp-builder}]
+
+  - repo: github/awesome-copilot
+    url: https://github.com/github/awesome-copilot
+    commit: 72b50b3a8e3730d0d4f715cb8202740894414f74
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-23T13:25:14+11:00"
+    reviewed_paths: [skills/github-actions-hardening/SKILL.md, README.md, LICENSE]
+    review: Read the GitHub Actions hardening skill and root MIT text; no scripts were run.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 3}
+    decision: adapt
+    reason: Adapt focused CI security checks and remove references to skills absent from this toolkit.
+    copyright: Copyright GitHub, Inc.
+    changes: "References to skills that are not in this toolkit were removed."
+    assets:
+      - {to: ai-engineering/mcp-security-audit, path: skills/mcp-security-audit}
+      - {to: architecture/cloud-design-patterns, path: skills/cloud-design-patterns}
+      - {to: developer/acquire-codebase-knowledge, path: skills/acquire-codebase-knowledge}
+      - {to: developer/test-gap-audit, path: skills/test-gap-audit}
+      - {to: platform/github-actions-hardening, path: skills/github-actions-hardening}
+      - {to: principal/incident-postmortem, path: skills/incident-postmortem}
+
+  - repo: wshobson/agents
+    url: https://github.com/wshobson/agents
+    commit: 6bd882757248cbe78282d8625b61fec169bf3045
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-25T11:04:37-05:00"
+    reviewed_paths: [docs/plugin-safety.md, docs/plugin-eval.md, plugins/incident-response/skills/connectivity-triage/SKILL.md, LICENSE]
+    review: Read plugin safety/eval docs and a copied connectivity-triage skill; sampled its evaluation guidance and MIT text.
+    scores: {fit: 3, instruction_quality: 2, maintenance: 3, license: 3, safety: 2, portability: 3}
+    decision: adapt
+    reason: Adapt four specific incident/observability skills; do not reuse the repo's experimental evaluation claims.
+    copyright: Copyright (c) 2024 Seth Hobson
+    changes: "Cross references renamed to skills in this toolkit."
+    assets:
+      - {to: field-engineering/connectivity-triage, path: plugins/incident-response/skills/connectivity-triage}
+      - {to: platform/incident-runbook-templates, path: plugins/incident-response/skills/incident-runbook-templates}
+      - to: platform/on-call-handoff-patterns
+        path: plugins/incident-response/skills/on-call-handoff-patterns
+        replace:
+          - ["[postmortem-writing](../postmortem-writing/SKILL.md) — Turn resolved incidents from the shift into structured postmortems", "`incident-postmortem` — Turn resolved incidents from the shift into structured postmortems"]
+      - {to: platform/slo-implementation, path: plugins/observability-monitoring/skills/slo-implementation}
+
+  - repo: mattpocock/skills
+    url: https://github.com/mattpocock/skills
+    commit: 688f28b1fffc493a91d0d92f4a41ec1a8a853194
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-23T08:30:31-06:00"
+    reviewed_paths: [skills/engineering/implement-spec/SKILL.md, skills/engineering/domain-modeling/SKILL.md, skills/productivity/handoff/SKILL.md, LICENSE]
+    review: Read spec, domain-modeling, and handoff skills and the MIT license; the toolkit uses domain modeling and questionnaire assets.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 2, portability: 2}
+    decision: adapt
+    reason: Adapt domain modeling and customer questionnaire techniques; omit tracker setup and mandatory external orchestration.
+    copyright: Copyright (c) 2026 Matt Pocock
+    changes: "ADR guidance now supersedes old records instead of deleting them, to match the adr skill. Questionnaire skill given a trigger description."
+    assets:
+      - {to: architecture/domain-modeling, path: skills/engineering/domain-modeling}
+      - to: field-engineering/to-questionnaire
+        path: skills/productivity/to-questionnaire
+        description: Turn a decision that needs outside knowledge into a questionnaire for someone else to fill in. Use when a customer or domain expert has facts you need before scoping, designing, or making a recommendation.
+
+  - repo: github/spec-kit
+    url: https://github.com/github/spec-kit
+    commit: 571736d35db0f0611f2faf90bc0703f2eb632670
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-22T09:48:51-06:00"
+    reviewed_paths: [templates/spec-template.md, templates/plan-template.md, templates/tasks-template.md, LICENSE]
+    review: Read spec, plan, task templates and root MIT license.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 2, portability: 2}
+    decision: link
+    reason: Keep as a reference; the toolkit has its own handoff and task contract.
+
+  - repo: trailofbits/skills
+    url: https://github.com/trailofbits/skills
+    commit: c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5
+    license: CC-BY-SA-4.0
+    license_file: LICENSE
+    last_commit: "2026-12-10T08:01:04-05:00"
+    reviewed_paths: [README.md, plugins/audit-context-building/skills/audit-context-building/SKILL.md, LICENSE]
+    review: Read root license and audit-context-building skill; did not run scripts.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 1, safety: 2, portability: 1}
+    decision: link
+    reason: Security audit reference, but share-alike content remains outside the MIT packs.
+
+  - repo: promptfoo/promptfoo
+    url: https://github.com/promptfoo/promptfoo
+    commit: 9c63098f1b0f234de965f9ac3ac4e2b376a1443f
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-26T03:26:13-08:00"
+    reviewed_paths: [README.md, docs/architecture/evaluator-runtime.md, docs/architecture/install-profiles.md, LICENSE]
+    review: Read project overview, evaluator runtime, install profiles, and MIT license.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 2}
+    decision: link
+    reason: Recommend as an optional evaluation tool; do not vendor the runtime or trigger paid model calls by default.
+
+  - repo: VoltAgent/awesome-claude-code-subagents
+    url: https://github.com/VoltAgent/awesome-claude-code-subagents
+    commit: bb1ae62123a2025aa66124393cca74157f5e15ac
+    license: MIT
+    license_file: LICENSE
+    last_commit: "2026-12-21T17:07:20+03:00"
+    reviewed_paths: [categories/08-business-product/sales-engineer.md, categories/08-business-product/customer-success-manager.md, categories/05-data-ai/llm-architect.md, LICENSE]
+    review: Read three role samples and MIT license; sampled skills contain questionable thresholds and broad tool access.
+    scores: {fit: 2, instruction_quality: 1, maintenance: 3, license: 3, safety: 1, portability: 1}
+    decision: link
+    reason: Use only as a long-tail role coverage catalog.
+
+  - repo: anthropics/skills
+    url: https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring
+    commit: 719bc4d770751e89b8937629f83a2f87bcdef070
+    license: no license file in reviewed folder
+    license_file: none
+    last_commit: "2026-12-22T19:49:57+00:00"
+    reviewed_paths: [skills/doc-coauthoring/SKILL.md]
+    review: Read the skill folder; no license file exists in it or at repository root.
+    scores: {fit: 2, instruction_quality: 3, maintenance: 3, license: 0, safety: 2, portability: 2}
+    decision: link
+    reason: No license file for the reviewed folder, so link only.
+

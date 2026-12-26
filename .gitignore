@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Toolkit generated and local state
+**/evals/results/
+.claude/settings.local.json
+
+# Copies made by tools/install.py when you install packs into this repo itself.
+# The source is in plugins/.
+.github/skills/
+.github/agents/
+.github/.ai-toolkit.json
+.claude/skills/
+.claude/agents/
+.claude/.ai-toolkit.json

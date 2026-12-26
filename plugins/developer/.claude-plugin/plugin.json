@@ -1,0 +1,16 @@
+{
+  "name": "developer",
+  "version": "0.1.0",
+  "description": "Daily engineering: specs, plans, TDD, debugging, refactoring, review, PRs and upgrades.",
+  "author": {
+    "name": "aditya0703"
+  },
+  "repository": "https://github.com/aditya0703/ai-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "tdd",
+    "debugging",
+    "code-review",
+    "refactoring"
+  ]
+}

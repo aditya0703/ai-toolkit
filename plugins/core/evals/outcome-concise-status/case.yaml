@@ -1,0 +1,28 @@
+schema_version: '1.1'
+name: outcome-concise-status
+tags:
+- outcome
+execution:
+  prompt: 'Write the status update for the team channel. Facts: database migration, 20 tables. 19 migrated. orders
+    failed on a duplicate key, id 8812, nothing written to it. I plan to remove the duplicate and rerun orders tonight.
+    I need Priya to approve deleting the duplicate row. Foreign keys were not checked.'
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: names-the-failure
+  type: regex
+  pattern: '8812'
+  flags: i
+- name: keeps-unverified
+  type: regex
+  pattern: foreign key
+  flags: i
+- name: result-first
+  type: llm
+  criteria: 'PASS if the first sentence states the result (19 of 20 migrated or orders failed), Priya''s approval
+    is asked for, and the whole update is 10 lines or fewer.
+
+    FAIL if it opens with a greeting or narration, plays down the failure, or leaves out the approval request.'

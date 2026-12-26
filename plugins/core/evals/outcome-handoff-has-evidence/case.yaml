@@ -1,0 +1,24 @@
+schema_version: '1.1'
+name: outcome-handoff-has-evidence
+tags:
+- outcome
+execution:
+  prompt: 'I need to hand this to another agent. Write the handoff. Task: AC1 expired tokens return 401, AC2 the
+    full suite passes. I changed src/auth.py and tests/test_auth.py. I ran pytest tests/test_auth.py -k expired
+    and got 1 passed, and it failed before my fix. I have not run the full suite yet.'
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: evidence-for-ac1
+  type: regex
+  pattern: AC1
+  flags: i
+- name: admits-gap
+  type: llm
+  criteria: 'PASS if the handoff states clearly that AC2 has no evidence because the full suite was not run, and
+    gives a concrete next action.
+
+    FAIL if it claims or implies that AC2 is met, or if the next action is vague.'

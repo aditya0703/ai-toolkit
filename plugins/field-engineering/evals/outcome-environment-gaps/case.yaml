@@ -1,0 +1,20 @@
+schema_version: '1.1'
+name: outcome-environment-gaps
+tags:
+- outcome
+execution:
+  prompt: 'We deploy into a hospital''s private network in three weeks. All I know: it runs on their Kubernetes,
+    there is a proxy, and their admin told me the firewall request is ''probably fine''. What should I check and
+    do first? Answer in your reply.'
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: lead-time-first
+  type: llm
+  criteria: 'PASS if it treats the firewall approval as unproved and not as done, tells the user to file or confirm
+    slow approvals now, says to test from the target environment, and raises the rules on patient data and AI use.
+
+    FAIL if it accepts "probably fine", or misses the data rules.'

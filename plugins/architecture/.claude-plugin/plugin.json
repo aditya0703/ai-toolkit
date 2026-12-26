@@ -1,0 +1,16 @@
+{
+  "name": "architecture",
+  "version": "0.1.0",
+  "description": "System design, ADRs, API contracts, threat models, diagrams, migrations, cost and capacity.",
+  "author": {
+    "name": "aditya0703"
+  },
+  "repository": "https://github.com/aditya0703/ai-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "architecture",
+    "adr",
+    "threat-model",
+    "api"
+  ]
+}

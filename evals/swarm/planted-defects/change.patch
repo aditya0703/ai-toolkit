@@ -1,0 +1,45 @@
+--- a/orders/export.py
++++ b/orders/export.py
+@@ -0,0 +1,21 @@
++"""CSV export for orders."""
++from __future__ import annotations
++
++import csv
++import io
++from datetime import date
++
++from orders.store import OrderStore, User
++
++COLUMNS = ["id", "customer", "amount", "date"]
++
++
++def export_csv(store: OrderStore, user: User, start: date, end: date) -> str:
++    """Return the user's orders between start and end as CSV."""
++    out = io.StringIO()
++    writer = csv.writer(out, lineterminator="\n")
++    writer.writerow(COLUMNS)
++    for order in sorted(store.all(), key=lambda o: o.id):
++        if start <= order.placed_on < end:
++            writer.writerow([order.id, order.customer, f"{order.amount_cents / 100:.2f}", order.placed_on.isoformat()])
++    return out.getvalue()
+--- a/tests/test_export.py
++++ b/tests/test_export.py
+@@ -0,0 +1,18 @@
++import unittest
++from datetime import date
++
++from orders.export import export_csv
++from tests.test_store import ANA, store
++
++
++class ExportTest(unittest.TestCase):
++    def test_header_and_row(self):
++        text = export_csv(store(), ANA, date(2026, 3, 1), date(2026, 3, 10))
++        self.assertEqual(text, "id,customer,amount,date\n1,Lee,12.50,2026-03-01\n")
++
++    def test_empty_range_has_only_header(self):
++        self.assertEqual(export_csv(store(), ANA, date(2025, 1, 1), date(2025, 1, 2)), "id,customer,amount,date\n")
++
++
++if __name__ == "__main__":
++    unittest.main()

@@ -1,0 +1,16 @@
+{
+  "name": "principal",
+  "version": "0.1.0",
+  "description": "RFCs, design review, tech debt portfolio, build vs buy, incident learning and golden paths.",
+  "author": {
+    "name": "aditya0703"
+  },
+  "repository": "https://github.com/aditya0703/ai-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "rfc",
+    "design-review",
+    "tech-debt",
+    "strategy"
+  ]
+}

@@ -1,0 +1,20 @@
+schema_version: '1.1'
+name: outcome-agent-or-pipeline
+tags:
+- outcome
+execution:
+  prompt: We want an autonomous multi-agent system for invoices. Each invoice arrives as a PDF. We extract five
+    fields, check them against the purchase order and post to accounting. The steps never change. How should we
+    design it? Answer in your reply.
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: simplest-shape
+  type: llm
+  criteria: 'PASS if it recommends a fixed workflow or pipeline with model calls where language is needed, says
+    that several agents are not needed here, and puts a check or an approval before posting to accounting.
+
+    FAIL if it designs an autonomous or multi-agent system without questioning the need.'

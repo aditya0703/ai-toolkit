@@ -1,0 +1,286 @@
+# One line per behavior. tools/gen_evals.py turns each into a `claude plugin eval` case.
+#   fires: a request a person would type that should load the skill. Never name the skill.
+#   quiet: a near miss that should not load it.
+core:
+  orchestrate:
+    fires: ["Build the CSV export feature end to end: requirements, code, review and docs. Use several agents."]
+    quiet: ["What does the --exec flag do in git rebase?"]
+  handoff:
+    fires: ["I'm out of time today. Write up where this auth work stands so another agent can continue without asking me anything."]
+    quiet: ["Rename the variable cnt to count in this snippet: cnt = len(rows)"]
+  track-work:
+    fires: ["We have nine related changes across three sessions. Set up something in the repo so we can see what's done, blocked and next."]
+    quiet: ["Is there a built-in way to sort a list of dicts by key in Python?"]
+  concise-output:
+    fires: ["Your updates are way too long. Give me the status of the migration work in a form I can read in ten seconds: 14 of 20 tables moved, orders table failed on a duplicate key, rest not started."]
+    quiet: ["Explain in depth how Raft leader election works, with all the edge cases."]
+  humanizer:
+    fires: ["This paragraph sounds like a robot wrote it, please fix: 'In today's rapidly evolving landscape, our solution serves as a testament to innovation, fostering seamless synergy.'"]
+    quiet: ["Fix the syntax error: def f(x) return x"]
+  verification-before-completion:
+    fires: ["I changed the parser. Can you confirm the bug is fixed so I can commit it?"]
+    quiet: ["What's the difference between a process and a thread?"]
+  source-driven-development:
+    fires: ["Add file uploads with the current version of our web framework, and make sure it follows the official docs, not some old blog pattern."]
+    quiet: ["Reverse this string in Python: 'abc'"]
+  toolkit-guide:
+    fires: ["I'm a solutions architect and new to this toolkit. What in here should I use first?"]
+    quiet: ["Convert 45 minutes to seconds."]
+field-engineering:
+  discovery:
+    fires: ["I have a first call Thursday with a customer's claims team. They say they need a chatbot. Help me prepare."]
+    quiet: ["Write a regex that matches ISO dates."]
+  to-questionnaire:
+    fires: ["Their security lead knows the answers about data residency but is never in our meetings. Help me get what I need from her in writing."]
+    quiet: ["Summarize this sentence in five words: the server restarted twice last night."]
+  environment-assessment:
+    fires: ["We start building inside the customer's private cloud next week. What do we need to check before we write code?"]
+    quiet: ["How do I exit vim?"]
+  connectivity-triage:
+    fires: ["From my Mac the customer's API times out through their VPN but other sites load. How do I find out where it breaks?"]
+    quiet: ["Design a REST API for a library catalog."]
+  scope-engagement:
+    fires: ["The customer agreed on the problem. Turn it into a six-week pilot scope with what's in, what's out and what they owe us."]
+    quiet: ["What is the capital of Portugal?"]
+  scope-change:
+    fires: ["Halfway through, the client now wants SSO and Salesforce sync by the same date. How do I answer?"]
+    quiet: ["Add a docstring to: def add(a, b): return a + b"]
+  estimate:
+    fires: ["How long will it take two engineers to move our nightly import to streaming? The VP wants a date."]
+    quiet: ["What is the time complexity of binary search?"]
+  work-breakdown:
+    fires: ["Here's the approved design for the document intake service. Split it into tickets three engineers can work on in parallel."]
+    quiet: ["Translate 'good morning' into Spanish."]
+  task-spec:
+    fires: ["Write a ticket for the contractor in Manila to add retry logic to the webhook sender. He can't ask me questions."]
+    quiet: ["What does HTTP 418 mean?"]
+  enterprise-integration:
+    fires: ["Our agent has to create purchase orders in the customer's SAP system. Sometimes the call times out and we don't know if it went through."]
+    quiet: ["Center a div with CSS."]
+  value-case:
+    fires: ["The CFO asks what we get for 400k a year on this AI claims assistant. Help me build the numbers."]
+    quiet: ["Calculate 15% of 240."]
+  regulated-readiness:
+    fires: ["A bank wants our lending support agent in production. Their risk team meets in two weeks. Are we ready?"]
+    quiet: ["Write a haiku about autumn."]
+  pilot-scorecard:
+    fires: ["We're about to start a four-week proof of concept with an insurer and nobody has written down what success means."]
+    quiet: ["What's the difference between TCP and UDP?"]
+  demo-prep:
+    fires: ["I'm showing the prototype to their COO on Tuesday for ten minutes. Half of it is flaky. Help me get ready."]
+    quiet: ["Write a unit test for a function that adds two numbers."]
+  readout:
+    fires: ["The diagnostic is finished. I need to present findings and a recommendation to their steering committee."]
+    quiet: ["List three sorting algorithms."]
+  status-report:
+    fires: ["Write this week's update for the customer sponsor from the merged PRs and open tickets."]
+    quiet: ["What is a closure in JavaScript?"]
+  rollout-runbook:
+    fires: ["The refund agent passed our offline tests. When and how do we let it act on real customers?"]
+    quiet: ["How do I list files by size in bash?"]
+  handover:
+    fires: ["Our engagement ends in two weeks. Their team has to run this service without us. What do we leave them?"]
+    quiet: ["Generate a random UUID in Go."]
+  adoption-and-scale:
+    fires: ["We gave 600 people AI licences and hardly anyone uses them for real work. What do we do?"]
+    quiet: ["What is the default port for PostgreSQL?"]
+  field-productization:
+    fires: ["Three customers in a row needed the same document-matching workaround. How do we turn that into something reusable?"]
+    quiet: ["Fix the indentation in this YAML: a:\\n b: 1"]
+developer:
+  spec-driven-development:
+    fires: ["I want to add team workspaces to our app but it's just an idea so far. Where do we start?"]
+    quiet: ["Rename this file from a.txt to b.txt."]
+  writing-plans:
+    fires: ["The spec for password reset is approved. Lay out the implementation steps before anyone touches code."]
+    quiet: ["What does the acronym REST stand for?"]
+  incremental-implementation:
+    fires: ["Take the next item from the plan. It touches the API, the worker and the UI."]
+    quiet: ["Explain what a mutex is."]
+  test-driven-development:
+    fires: ["Implement a function that parses durations like '1h30m' into seconds."]
+    quiet: ["Which license does the Linux kernel use?"]
+  systematic-debugging:
+    fires: ["Checkout fails for about 1 in 50 users since yesterday and I have no idea why."]
+    quiet: ["Write a short bio for a software engineer named Sam."]
+  code-simplification:
+    fires: ["This function works but has five nested ifs and nobody wants to touch it. Clean it up without changing behavior."]
+    quiet: ["Add a new endpoint that returns the server time."]
+  code-review-and-quality:
+    fires: ["Look over this diff before I merge it:\n- if user.is_admin:\n+ if user.is_admin or request.args.get('debug'):"]
+    quiet: ["What's a good name for a Git branch about login?"]
+  receiving-code-review:
+    fires: ["The reviewer left six comments on my PR. Two seem wrong to me. Help me work through them."]
+    quiet: ["Print the first ten Fibonacci numbers."]
+  using-git-worktrees:
+    fires: ["I need to start a second feature without disturbing my half-finished branch. Set up an isolated copy to work in."]
+    quiet: ["How do I undo my last commit but keep the changes?"]
+  performance-optimization:
+    fires: ["Our orders page takes nine seconds to load. Make it fast."]
+    quiet: ["Write a README for a hello world project."]
+  security-and-hardening:
+    fires: ["This endpoint takes a filename from the query string and returns the file. Is that safe, and what should I change?"]
+    quiet: ["What year was Python first released?"]
+  acquire-codebase-knowledge:
+    fires: ["I just inherited this repo and there are no docs. Map it so I can get up to speed."]
+    quiet: ["Add a comment above this line: x = 5"]
+  test-gap-audit:
+    fires: ["Coverage says 85% but bugs keep getting through. Which tests are we missing?"]
+    quiet: ["What is dependency injection?"]
+  dependency-upgrade:
+    fires: ["We're two major versions behind on our web framework and there's a security advisory. How do we get current safely?"]
+    quiet: ["Create an empty Python package folder structure."]
+  pr-description:
+    fires: ["My branch is ready. Write the text for the pull request so reviewers know where to look."]
+    quiet: ["What's the shortcut for find in VS Code?"]
+architecture:
+  system-design:
+    fires: ["Design a notification service for 5 million users with email, push and SMS."]
+    quiet: ["Fix the typo in this sentence: 'teh cat'."]
+  design-doc:
+    fires: ["Write a two-page proposal for moving file storage from local disk to object storage."]
+    quiet: ["What does the ls command do?"]
+  adr:
+    fires: ["We decided to use Postgres as the job queue instead of adding Kafka. Record that so people stop asking."]
+    quiet: ["Insert a row into a table with SQL."]
+  api-and-interface-design:
+    fires: ["Define the public endpoints and error format for our new billing service before the frontend team starts."]
+    quiet: ["What's the weather usually like in Oslo in May?"]
+  threat-model:
+    fires: ["We're adding a feature where customers upload documents and an LLM agent acts on them. What could an attacker do?"]
+    quiet: ["Sort these numbers: 3, 1, 2"]
+  c4-diagram:
+    fires: ["Draw a picture for our README of the services in this repo and how they talk to each other."]
+    quiet: ["Write a SQL query that counts users by country."]
+  arch-diagram:
+    fires: ["I need an image of our AWS setup with the real AWS icons for a customer slide."]
+    quiet: ["Explain what a load balancer is in one sentence."]
+  cost-and-capacity:
+    fires: ["Traffic will grow five times next year. What breaks first and what will it cost?"]
+    quiet: ["What does CPU stand for?"]
+  domain-modeling:
+    fires: ["Half the team says account and means customer, the other half means login. Help us settle the terms."]
+    quiet: ["Generate ten fake email addresses for testing."]
+  deprecation-and-migration:
+    fires: ["We need to retire the v1 API, but 40 clients still call it. How do we get rid of it?"]
+    quiet: ["Write a for loop in Rust."]
+  cloud-design-patterns:
+    fires: ["One slow supplier API is dragging down our whole platform. Which distributed systems pattern fixes that?"]
+    quiet: ["What's the plural of index?"]
+principal:
+  rfc:
+    fires: ["I want every backend team to adopt one event format. Help me write the proposal and get a decision."]
+    quiet: ["What's 7 times 8?"]
+  design-review:
+    fires: ["Another team sent me their design for a multi-tenant data platform. Tell me what's wrong with it before they build it."]
+    quiet: ["Suggest a font for a slide title."]
+  tech-debt-portfolio:
+    fires: ["We have 60 cleanup items and leadership gives us one engineer for a quarter. Which ones do we do?"]
+    quiet: ["Delete trailing whitespace from this line: 'abc   '"]
+  build-vs-buy:
+    fires: ["Should we write our own feature flag system or pay a vendor?"]
+    quiet: ["How do I declare a constant in TypeScript?"]
+  golden-path:
+    fires: ["Eleven teams each deploy in their own way. How do we get to one standard that people will actually use?"]
+    quiet: ["What is a semaphore?"]
+  incident-postmortem:
+    fires: ["Payments were down for 47 minutes last night. It's fixed. Help us write up what happened and what to change."]
+    quiet: ["Write a commit message for fixing a typo."]
+  doubt-driven-development:
+    fires: ["I'm about to run an irreversible data migration based on this plan. Try hard to prove me wrong first."]
+    quiet: ["What does JSON stand for?"]
+ai-engineering:
+  prompt-design:
+    fires: ["Our support ticket classifier prompt gives a different label every time I run it. Help me fix the prompt."]
+    quiet: ["How do I install Node on a Mac?"]
+  agent-design:
+    fires: ["Should our invoice processing be an autonomous agent or a fixed pipeline? And what tools should it get?"]
+    quiet: ["Write a CSS rule for red text."]
+  rag-design:
+    fires: ["We want to answer employee questions from 20,000 policy PDFs. How should we build the search part?"]
+    quiet: ["What does PDF stand for?"]
+  guardrails:
+    fires: ["Our email assistant reads incoming messages and can send replies. How do we stop a malicious email from taking it over?"]
+    quiet: ["Write a function that checks if a number is even."]
+  llm-observability:
+    fires: ["A customer complained about an answer our bot gave last week and we can't reconstruct what happened. What should we be logging?"]
+    quiet: ["What is a foreign key?"]
+  llm-cost-and-latency:
+    fires: ["Our LLM bill tripled and answers take 12 seconds. Where do we start?"]
+    quiet: ["Name three JavaScript frameworks."]
+  context-engineering:
+    fires: ["My coding agent keeps forgetting our conventions and its answers get worse the longer the session runs."]
+    quiet: ["What does DNS do?"]
+  agent-instructions:
+    fires: ["Write an AGENTS.md for this repo so coding agents stop breaking our build."]
+    quiet: ["Multiply these matrices: [[1,2],[3,4]] and [[1,0],[0,1]]"]
+  mcp-builder:
+    fires: ["I want to expose our internal ticket system to AI assistants through MCP. Build the server."]
+    quiet: ["Write a bash script that says hello."]
+  mcp-security-audit:
+    fires: ["Check our .mcp.json before we roll it out to the whole company. Is anything in there risky?"]
+    quiet: ["Pretty-print this JSON: {\"a\":1}"]
+  eval-harness:
+    fires: ["How do we know if our agent is reliable enough to ship? It works in demos but we have no numbers."]
+    quiet: ["What is the largest planet?"]
+  eval-audit:
+    fires: ["I took over an LLM evaluation setup with 14 dashboards and I don't trust any of them. Find out what's wrong."]
+    quiet: ["Write a unit test for string reversal."]
+  error-discovery:
+    fires: ["I have 200 traces from our assistant and a feeling that it's bad. Help me find out how it fails."]
+    quiet: ["Why does my Python script say ModuleNotFoundError: No module named 'requests'?"]
+  write-judge-prompt:
+    fires: ["I need an automated check for whether our bot's replies are condescending. Code can't detect that."]
+    quiet: ["Validate that this string is a valid email address in Python."]
+  write-code-eval:
+    fires: ["Our extractor sometimes returns invoices without a total. Write an automated check that flags those outputs."]
+    quiet: ["Tell me a joke about compilers."]
+  validate-evaluator:
+    fires: ["Our LLM judge says 95% of answers are fine, but users disagree. How do I check the judge against human labels?"]
+    quiet: ["What does HTML stand for?"]
+  evaluate-rag:
+    fires: ["Our document Q&A gives wrong answers. How do I measure whether it's the search or the model?"]
+    quiet: ["Write a SELECT statement for all active users."]
+  generate-synthetic-data:
+    fires: ["We launch next month and have no real user queries yet. Create varied test inputs for our travel assistant."]
+    quiet: ["Give me one random number between 1 and 10."]
+  build-review-interface:
+    fires: ["Our experts label AI outputs in a spreadsheet and hate it. Build them a page to review and mark them."]
+    quiet: ["What are the HTTP methods?"]
+  agent-incident-review:
+    fires: ["Our support agent refunded 80 customers it shouldn't have. We stopped it. Now what do we learn from this?"]
+    quiet: ["Reformat this date: 2026-01-05 to Jan 5, 2026"]
+  unattended-readiness:
+    fires: ["I want to run a coding agent every night from CI with nobody watching. What do I need in place?"]
+    quiet: ["What does cron syntax '0 5 * * *' mean?"]
+platform:
+  ci-cd-and-automation:
+    fires: ["This repo has no pipeline. Set up tests, lint and deploy on every merge."]
+    quiet: ["What's the difference between == and === in JavaScript?"]
+  github-actions-hardening:
+    fires: ["Our workflow uses pull_request_target and echoes the PR title. Is that a security problem?"]
+    quiet: ["What is GitHub?"]
+  infrastructure-review:
+    fires: ["Here's the terraform plan output for production: 3 to add, 1 to change, 2 to destroy. Can I apply it?"]
+    quiet: ["What does IaC stand for?"]
+  observability-and-instrumentation:
+    fires: ["We ship this payment worker on Monday and have no way to see if it's working. Add what we need."]
+    quiet: ["Write a print statement in Python."]
+  slo-implementation:
+    fires: ["How reliable should our API be, and how do we alert on it without waking people for nothing?"]
+    quiet: ["What does SLA stand for?"]
+  shipping-and-launch:
+    fires: ["We go live with the new checkout on Friday. What needs to be in place?"]
+    quiet: ["How do I create a new folder in Finder?"]
+  rollback:
+    fires: ["Errors jumped right after the deploy ten minutes ago. Do we revert, and what about the database migration it ran?"]
+    quiet: ["What is semantic versioning?"]
+  incident-runbook-templates:
+    fires: ["Write the page our on-call opens when the database runs out of connections."]
+    quiet: ["What is a primary key?"]
+  on-call-handoff-patterns:
+    fires: ["My on-call week ends tonight with one open incident. What do I pass on to the next person?"]
+    quiet: ["Count the vowels in 'infrastructure'."]
+  secrets-and-access:
+    fires: ["Someone committed our production API key to a public repo an hour ago. What now?"]
+    quiet: ["Generate a lorem ipsum paragraph."]

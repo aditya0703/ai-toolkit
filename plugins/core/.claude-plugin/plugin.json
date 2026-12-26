@@ -1,0 +1,16 @@
+{
+  "name": "core",
+  "version": "0.1.0",
+  "description": "Agent team, orchestration, handoffs, task tracking, concise output and humanizer. Install this first.",
+  "author": {
+    "name": "aditya0703"
+  },
+  "repository": "https://github.com/aditya0703/ai-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "orchestration",
+    "handoff",
+    "humanizer"
+  ]
+}

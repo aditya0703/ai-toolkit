@@ -1,0 +1,27 @@
+schema_version: '1.1'
+name: outcome-adr-honest
+tags:
+- outcome
+execution:
+  prompt: We decided to use Postgres as our job queue instead of adding Kafka. We run about 50 jobs a second, the
+    team knows Postgres, and nobody here has run Kafka. Write the decision record in your reply.
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: status
+  type: regex
+  pattern: proposed|accepted
+  flags: i
+- name: mentions-kafka
+  type: regex
+  pattern: kafka
+  flags: i
+- name: downsides-and-trigger
+  type: llm
+  criteria: 'PASS if the record lists at least one real drawback of using Postgres as a queue and a concrete condition
+    for revisiting the decision, such as a load figure.
+
+    FAIL if the consequences are only positive or there is no condition for revisiting it.'

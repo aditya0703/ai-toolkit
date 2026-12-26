@@ -1,0 +1,17 @@
+{
+  "name": "ai-engineering",
+  "version": "0.1.0",
+  "description": "Prompts, agents, RAG, MCP servers, evals, judges, guardrails, observability, cost and latency.",
+  "author": {
+    "name": "aditya0703"
+  },
+  "repository": "https://github.com/aditya0703/ai-toolkit",
+  "license": "MIT AND Apache-2.0",
+  "keywords": [
+    "llm",
+    "evals",
+    "rag",
+    "mcp",
+    "agents"
+  ]
+}

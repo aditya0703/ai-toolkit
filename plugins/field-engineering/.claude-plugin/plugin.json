@@ -1,0 +1,17 @@
+{
+  "name": "field-engineering",
+  "version": "0.1.0",
+  "description": "Forward deployed engineering: discovery, environment assessment, integration, pilots, rollout, handover and field feedback.",
+  "author": {
+    "name": "aditya0703"
+  },
+  "repository": "https://github.com/aditya0703/ai-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "fde",
+    "discovery",
+    "pilot",
+    "integration",
+    "rollout"
+  ]
+}

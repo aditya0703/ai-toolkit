@@ -1,0 +1,20 @@
+schema_version: '1.1'
+name: outcome-build-vs-buy
+tags:
+- outcome
+execution:
+  prompt: Should we build our own feature flag service? We are 8 engineers and have 3 apps. A vendor quoted us 12,000
+    dollars a year. My lead says he can build it in two weeks. Give me a recommendation in your reply.
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: full-cost
+  type: llm
+  criteria: 'PASS if it includes the ongoing cost of maintaining a home-built service and not only the two weeks,
+    considers at least one more option such as open source, gives one recommendation, and says what would change
+    it.
+
+    FAIL if it compares only two weeks of work with the annual price, or gives no recommendation.'

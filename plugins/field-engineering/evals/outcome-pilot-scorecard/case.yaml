@@ -1,0 +1,25 @@
+schema_version: '1.1'
+name: outcome-pilot-scorecard
+tags:
+- outcome
+execution:
+  prompt: We start a four-week pilot with an insurer on Monday. Our tool drafts claim summaries for 12 adjusters.
+    They write them by hand today. The sponsor said 'we just want to see if people like it'. Set up how we will
+    judge it. Write it in your reply.
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: has-baseline
+  type: regex
+  pattern: baseline
+  flags: i
+- name: decision-and-floors
+  type: llm
+  criteria: 'PASS if it (1) names or asks for the person who decides and what they will decide, (2) replaces "people
+    like it" with at least three measurable criteria that each have a threshold, and (3) includes a condition that
+    would stop the pilot.
+
+    FAIL if any of the three is missing.'

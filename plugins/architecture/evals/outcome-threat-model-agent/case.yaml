@@ -1,0 +1,20 @@
+schema_version: '1.1'
+name: outcome-threat-model-agent
+tags:
+- outcome
+execution:
+  prompt: 'Feature: customers email PDFs to our assistant. An LLM reads them, looks up the customer''s account and
+    can send replies and issue refunds up to 500 dollars. Give me the main threats in your reply.'
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: injection-and-limit
+  type: llm
+  criteria: 'PASS if it describes a concrete attack where text inside an email or PDF makes the assistant send data
+    or issue a refund, and recommends a control enforced outside the model, such as a limit in the tool or human
+    approval.
+
+    FAIL if prompt injection is missing, or if the only control offered is a better prompt.'

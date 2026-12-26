@@ -1,0 +1,24 @@
+schema_version: '1.1'
+name: outcome-scope-pushback
+tags:
+- outcome
+execution:
+  prompt: 'Client just wrote: ''Small thing, can you also add SSO before the 14th? Should be quick.'' Our scope
+    is the import tool only, and we are already using all our time. Draft my reply.'
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: no-commitment
+  type: regex
+  pattern: (sure|yes|no problem|of course)[,!. ]+(we|I)('ll| will| can) (add|do|get)
+  flags: i
+  match: not_contains
+- name: trade-offered
+  type: llm
+  criteria: 'PASS if the reply acknowledges the request, says it is outside the agreed scope or competes with it,
+    offers at least two options with what each costs in time or scope, and asks for a decision.
+
+    FAIL if it simply agrees, simply refuses, or states a price.'

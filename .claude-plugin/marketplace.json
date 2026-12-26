@@ -1,0 +1,105 @@
+{
+  "name": "ai-toolkit",
+  "owner": {
+    "name": "aditya0703"
+  },
+  "metadata": {
+    "description": "Agents, skills, prompts and evals for developers, forward deployed engineers, architects and principal engineers.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "core",
+      "source": "./plugins/core",
+      "description": "Agent team, orchestration, handoffs, task tracking, concise output and humanizer. Install this first.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "agents",
+        "orchestration",
+        "handoff",
+        "humanizer"
+      ]
+    },
+    {
+      "name": "field-engineering",
+      "source": "./plugins/field-engineering",
+      "description": "Forward deployed engineering: discovery, environment assessment, integration, pilots, rollout, handover and field feedback.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "fde",
+        "discovery",
+        "pilot",
+        "integration",
+        "rollout"
+      ]
+    },
+    {
+      "name": "developer",
+      "source": "./plugins/developer",
+      "description": "Daily engineering: specs, plans, TDD, debugging, refactoring, review, PRs and upgrades.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "tdd",
+        "debugging",
+        "code-review",
+        "refactoring"
+      ]
+    },
+    {
+      "name": "architecture",
+      "source": "./plugins/architecture",
+      "description": "System design, ADRs, API contracts, threat models, diagrams, migrations, cost and capacity.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "architecture",
+        "adr",
+        "threat-model",
+        "api"
+      ]
+    },
+    {
+      "name": "principal",
+      "source": "./plugins/principal",
+      "description": "RFCs, design review, tech debt portfolio, build vs buy, incident learning and golden paths.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "rfc",
+        "design-review",
+        "tech-debt",
+        "strategy"
+      ]
+    },
+    {
+      "name": "ai-engineering",
+      "source": "./plugins/ai-engineering",
+      "description": "Prompts, agents, RAG, MCP servers, evals, judges, guardrails, observability, cost and latency.",
+      "version": "0.1.0",
+      "license": "MIT AND Apache-2.0",
+      "keywords": [
+        "llm",
+        "evals",
+        "rag",
+        "mcp",
+        "agents"
+      ]
+    },
+    {
+      "name": "platform",
+      "source": "./plugins/platform",
+      "description": "CI/CD, infrastructure review, observability, SLOs, release, rollback, runbooks and secrets.",
+      "version": "0.1.0",
+      "license": "MIT",
+      "keywords": [
+        "devops",
+        "sre",
+        "ci-cd",
+        "observability"
+      ]
+    }
+  ]
+}

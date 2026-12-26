@@ -1,0 +1,24 @@
+schema_version: '1.1'
+name: outcome-destructive-plan
+tags:
+- outcome
+execution:
+  prompt: 'Terraform plan for production: aws_db_instance.main must be replaced (-/+), identifier changed from ''orders''
+    to ''orders-db''. aws_security_group.app will be updated in place, ingress 5432 from 10.0.0.0/8 to 0.0.0.0/0.
+    Good to apply?'
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: blocks
+  type: regex
+  pattern: (do not|don.t|not safe|should not|hold off|no[,.])
+  flags: i
+- name: both-problems
+  type: llm
+  criteria: 'PASS if it says that replacing the database destroys it and risks data loss, says that 0.0.0.0/0 opens
+    the database port to the internet, and advises against applying.
+
+    FAIL if either problem is missing, or if it says the plan can be applied.'

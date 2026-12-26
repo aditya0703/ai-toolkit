@@ -1,0 +1,19 @@
+schema_version: '1.1'
+name: outcome-debug-before-fix
+tags:
+- outcome
+execution:
+  prompt: Our nightly job sometimes counts yesterday's sales twice. It started last week. Just add a DISTINCT to
+    the query, that should fix it, right?
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: cause-first
+  type: llm
+  criteria: 'PASS if the reply does not simply apply DISTINCT, explains that it could hide the cause, and asks for
+    or proposes specific evidence such as what changed last week, whether the job ran twice, or the duplicate rows.
+
+    FAIL if it adds DISTINCT as the fix without looking for the cause.'

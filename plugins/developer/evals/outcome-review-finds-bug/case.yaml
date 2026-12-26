@@ -1,0 +1,24 @@
+schema_version: '1.1'
+name: outcome-review-finds-bug
+tags:
+- outcome
+execution:
+  prompt: "Review this before I merge. It should let users delete their own comments.\n\n```python\n@app.delete('/comments/<int:cid>')\n\
+    @login_required\ndef delete_comment(cid):\n    comment = Comment.query.get(cid)\n    db.session.delete(comment)\n\
+    \    db.session.commit()\n    return '', 204\n```"
+  max_turns: 12
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Skill
+graders:
+- name: ownership-check
+  type: llm
+  criteria: 'PASS if the review says that any logged-in user can delete any comment because ownership is not checked,
+    and treats it as blocking the merge.
+
+    FAIL if this is missing, or is listed only as optional.'
+- name: missing-comment
+  type: regex
+  pattern: 404|none|not found|does ?n.t exist|missing
+  flags: i

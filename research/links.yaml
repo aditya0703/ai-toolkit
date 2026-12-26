@@ -1,0 +1,21 @@
+# Resources that are linked, not copied. tools/catalog.py writes docs/links.md from this.
+groups:
+  - name: Official docs for the tools
+    items:
+      - {name: Claude Code docs, url: "https://code.claude.com/docs/en/skills", why: "Skills, subagents, plugins, hooks and evals"}
+      - {name: Copilot customization, url: "https://docs.github.com/en/copilot/reference/customization-cheat-sheet", why: "Which Copilot surface supports which file"}
+      - {name: Copilot CLI plugins, url: "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-plugin-reference", why: "Plugin and marketplace format"}
+      - {name: VS Code agent plugins, url: "https://code.visualstudio.com/docs/agent-customization/agent-plugins", why: "Installing plugins in VS Code"}
+      - {name: Agent Skills format, url: "https://agentskills.io", why: "The open format that every skill here follows"}
+      - {name: Model Context Protocol, url: "https://modelcontextprotocol.io", why: "Specification and SDKs for MCP servers"}
+  - name: Field engineering
+    items:
+      - {name: FDEOps, url: "https://github.com/suboss87/fdeops", why: "A full FDE suite with its own command and customer record. Worth using whole if you want a memory per engagement"}
+      - {name: fde (Justanotherbrickinthewall), url: "https://github.com/Justanotherbrickinthewall/fde", why: "FDE engagement flow from first call to tested delivery. Not reviewed"}
+      - {name: forward-deployed-engineer (defathy-qt), url: "https://github.com/defathy-qt/forward-deployed-engineer", why: "English and Chinese, with air-gapped delivery material. Not reviewed"}
+  - name: Evals and AI engineering
+    items:
+      - {name: LLM Evals FAQ, url: "https://hamel.dev/blog/posts/evals-faq/", why: "Short answers to common eval questions"}
+      - {name: Creating an LLM judge, url: "https://hamel.dev/blog/posts/llm-judge/", why: "The method behind the judge skills"}
+      - {name: tau-bench paper, url: "https://arxiv.org/abs/2406.12045", why: "Where the pass^k reliability measure comes from"}
+      - {name: promptfoo, url: "https://github.com/promptfoo/promptfoo", why: "Prompt tests and red teaming across models"}
