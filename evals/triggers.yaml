@@ -1,4 +1,4 @@
-# One line per behavior. tools/gen_evals.py turns each into a `claude plugin eval` case.
+# One line per behavior. tools/gen_evals.py turns each into a review fixture; it does not run a model.
 #   fires: a request a person would type that should load the skill. Never name the skill.
 #   quiet: a near miss that should not load it.
 core:

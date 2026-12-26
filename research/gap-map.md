@@ -36,7 +36,7 @@ Each listed user job has a route through the installed toolkit. `adapt` identifi
 | AI engineer | Design agents | write/adapt | `agent-design`, `agent-instructions`, `context-engineering`, `unattended-readiness` | [Agent Skills spec](https://agentskills.io/specification) |
 | AI engineer | Design tools and MCP | adapt | `mcp-builder`, `mcp-security-audit`, `enterprise-integration` | [Anthropic MCP Builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder) and [OWASP MCP security](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html) |
 | AI engineer | Design RAG | write/adapt | `rag-design`, `evaluate-rag`, `error-discovery` | [AI Evals Course skills](https://github.com/ai-evals-course/evals-skills) |
-| AI engineer | Design evaluations | adapt | `eval-harness`, `eval-audit`, `validate-evaluator`, `write-code-eval`, `write-judge-prompt` | [promptfoo](https://github.com/promptfoo/promptfoo) |
+| AI engineer | Design evaluations | adapt | `eval-harness`, `eval-audit`, `validate-evaluator`, `write-code-eval`, `write-judge-prompt` | Offline fixture checks only; model behavior is unmeasured |
 | AI engineer | Observe LLM systems | write/adapt | `llm-observability`, `build-review-interface`, `error-discovery` | `wshobson/agents` |
 | AI engineer | Add guardrails | write/adapt | `guardrails`, `mcp-security-audit`, `security-and-hardening` | [OWASP MCP security](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html) and Trail of Bits (link-only) |
 | AI engineer | Manage cost and latency | write | `llm-cost-and-latency` | [FinOps unit economics](https://framework.finops.org/framework/capabilities/unit-economics/) |

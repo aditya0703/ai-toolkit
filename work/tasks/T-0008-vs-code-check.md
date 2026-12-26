@@ -1,6 +1,6 @@
 ---
 id: T-0008
-title: Check the packs in Copilot in VS Code
+title: Check local pack listings in both CLIs
 phase: 6
 status: done
 owner: test-engineer
@@ -15,7 +15,7 @@ updated: 2026-12-26
 
 ## Goal
 
-Confirm it works in the tool the owner uses every day.
+Confirm that both command-line tools list all seven local plugin packs. This recorded check does not verify the VS Code UI.
 
 ## Context
 

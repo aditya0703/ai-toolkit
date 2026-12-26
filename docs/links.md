@@ -10,7 +10,6 @@ Good work that is not copied here. Read each project's license before you copy f
 |---|---|---|
 | [github/spec-kit](https://github.com/github/spec-kit) | MIT | Keep as a reference; the toolkit has its own handoff and task contract. |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | CC-BY-SA-4.0 | Security audit reference, but share-alike content remains outside the MIT packs. |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | MIT | Recommend as an optional evaluation tool; do not vendor the runtime or trigger paid model calls by default. |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | Use only as a long-tail role coverage catalog. |
 | [anthropics/skills](https://github.com/anthropics/skills) | no license file in reviewed folder | No license file for the reviewed folder, so link only. |
 
@@ -42,4 +41,3 @@ Also reused in part, and worth reading in full: [blader/humanizer](https://githu
 | [LLM Evals FAQ](https://hamel.dev/blog/posts/evals-faq/) | Short answers to common eval questions |
 | [Creating an LLM judge](https://hamel.dev/blog/posts/llm-judge/) | The method behind the judge skills |
 | [tau-bench paper](https://arxiv.org/abs/2406.12045) | Where the pass^k reliability measure comes from |
-| [promptfoo](https://github.com/promptfoo/promptfoo) | Prompt tests and red teaming across models |

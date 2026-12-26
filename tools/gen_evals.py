@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate one `claude plugin eval` trigger case per line of evals/triggers.yaml.
+"""Generate one trigger review fixture per line of evals/triggers.yaml.
 
     python3 tools/gen_evals.py           write plugins/<pack>/evals/<case>/case.yaml
     python3 tools/gen_evals.py --check   exit 1 if a generated case is missing, stale or orphaned

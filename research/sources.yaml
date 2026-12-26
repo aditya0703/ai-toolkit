@@ -272,18 +272,6 @@ sources:
     decision: link
     reason: Security audit reference, but share-alike content remains outside the MIT packs.
 
-  - repo: promptfoo/promptfoo
-    url: https://github.com/promptfoo/promptfoo
-    commit: 9c63098f1b0f234de965f9ac3ac4e2b376a1443f
-    license: MIT
-    license_file: LICENSE
-    last_commit: "2026-12-26T03:26:13-08:00"
-    reviewed_paths: [README.md, docs/architecture/evaluator-runtime.md, docs/architecture/install-profiles.md, LICENSE]
-    review: Read project overview, evaluator runtime, install profiles, and MIT license.
-    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 2}
-    decision: link
-    reason: Recommend as an optional evaluation tool; do not vendor the runtime or trigger paid model calls by default.
-
   - repo: VoltAgent/awesome-claude-code-subagents
     url: https://github.com/VoltAgent/awesome-claude-code-subagents
     commit: bb1ae62123a2025aa66124393cca74157f5e15ac

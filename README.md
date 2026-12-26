@@ -9,7 +9,7 @@ Agents, skills, prompts and evals for forward deployed engineers, developers, ar
 
 [Browse the catalog](docs/catalog.md)
 
-> **Version 0.1.** The files are validated and both CLIs can load them. The evals are written but have not been run against a model yet, so treat quality as unproven. See [the eval report](docs/eval-report.md).
+> **Version 0.1.** All seven packs were listed by Claude Code and Copilot CLI in recorded local checks. Model behavior has not been measured. The toolkit adds no paid dependencies or model API calls; its supported checks run locally. See [the eval report](docs/eval-report.md).
 
 ## Install
 
@@ -26,21 +26,29 @@ Reload VS Code and open Copilot Chat. Type `/` to see the skills, and pick an ag
 
 ### Claude Code
 
+From the toolkit directory before it is published:
+
 ```
-/plugin marketplace add aditya0703/ai-toolkit
+/plugin marketplace add .
 /plugin install core@ai-toolkit
 /plugin install field-engineering@ai-toolkit
 ```
 
+After publication, replace `.` with the repository URL.
+
 ### Copilot CLI
 
+From the toolkit directory before it is published:
+
 ```bash
-copilot plugin marketplace add aditya0703/ai-toolkit
+copilot plugin marketplace add .
 copilot plugin install core@ai-toolkit
 copilot plugin install field-engineering@ai-toolkit
 ```
 
-The last two need the repo to be pushed to GitHub first. Until then, use a local path: `/plugin marketplace add ./ai-toolkit`.
+After publication, use the repository URL in `copilot plugin marketplace add`.
+
+After publication, Claude Code can use `/plugin marketplace add aditya0703/ai-toolkit`; Copilot CLI can use `copilot plugin marketplace add aditya0703/ai-toolkit`.
 
 ## Try it
 
@@ -90,6 +98,16 @@ flowchart LR
 ## Guides
 
 [Forward deployed engineer](docs/guides/fde.md) | [Developer](docs/guides/developer.md) | [Architect](docs/guides/architect.md) | [Principal engineer](docs/guides/principal.md)
+
+## Local checks
+
+```bash
+python3 tools/validate.py
+python3 -m unittest discover -s tools/tests
+python3 evals/swarm/planted-defects/score.py --prove
+```
+
+These checks require no model API or paid service. They verify toolkit files and deterministic fixtures, not AI output quality.
 
 ## Keep building
 

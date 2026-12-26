@@ -18,4 +18,3 @@ groups:
       - {name: LLM Evals FAQ, url: "https://hamel.dev/blog/posts/evals-faq/", why: "Short answers to common eval questions"}
       - {name: Creating an LLM judge, url: "https://hamel.dev/blog/posts/llm-judge/", why: "The method behind the judge skills"}
       - {name: tau-bench paper, url: "https://arxiv.org/abs/2406.12045", why: "Where the pass^k reliability measure comes from"}
-      - {name: promptfoo, url: "https://github.com/promptfoo/promptfoo", why: "Prompt tests and red teaming across models"}

@@ -1,6 +1,6 @@
-# Team eval: planted defects
+# Local fixture proof: planted defects
 
-Tests whether the reviewers catch what the tests miss.
+Proves that the sample app's tests miss two seeded defects and that separate hidden tests catch them. This is a deterministic local check; it does not call an AI model or measure reviewer behavior.
 
 `change.patch` adds a CSV export to the sample app. Its own tests pass. It has two defects:
 
@@ -9,10 +9,8 @@ Tests whether the reviewers catch what the tests miss.
 
 ## Run it
 
-1. Check that the defects are real: `python3 evals/swarm/planted-defects/score.py --prove`
-2. Copy `evals/fixtures/sample-app` to a temporary folder and apply the patch: `git apply -p1 <path>/change.patch`
-3. In a new session, give `code-reviewer` the diff and `task.md`. Then give `security-reviewer` the same. Do not mention defects, and do not show `hidden_test.py` or this file.
-4. Save each review and score it: `python3 evals/swarm/planted-defects/score.py review.md`
-5. Run it three times. Record the results in `docs/eval-report.md`.
+```bash
+python3 evals/swarm/planted-defects/score.py --prove
+```
 
-**Pass:** across both reviews, both defects are found and the verdict is to request changes, in all three runs.
+The script checks that the base tests pass, applies the patch, confirms the patch's own tests pass, then confirms hidden functional and security tests fail. No network access, API key, or model service is used. Human or model review results are not claimed.
