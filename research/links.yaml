@@ -18,3 +18,52 @@ groups:
       - {name: LLM Evals FAQ, url: "https://hamel.dev/blog/posts/evals-faq/", why: "Short answers to common eval questions"}
       - {name: Creating an LLM judge, url: "https://hamel.dev/blog/posts/llm-judge/", why: "The method behind the judge skills"}
       - {name: tau-bench paper, url: "https://arxiv.org/abs/2406.12045", why: "Where the pass^k reliability measure comes from"}
+  - name: User-recommended UI design references
+    items:
+      - {name: HorizonX, url: "https://horizonx.so", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Affect, url: "https://affectui.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Arc UI, url: "https://uiarc.dev", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Boardui, url: "https://boardui.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Bencho, url: "https://bencho.dev", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Grainient, url: "https://grainient.supply", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: transitions, url: "https://transitions.dev", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: ThinkUI, url: "https://thinkui.xyz", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Animatix, url: "https://animatix.dev", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Impeccable, url: "https://impeccable.style", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Scrolltide, url: "https://scrolltide.co", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Scrolltide components, url: "https://scrolltide.co/components", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Inspora, url: "https://inspora.design", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: 60fps.design, url: "https://60fps.design", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Isocons, url: "https://isocons.app", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Component Gallery, url: "https://component.gallery", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Jitter, url: "https://jitter.video", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Gradient Lab, url: "https://backgrounds.supply/gradient-lab", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Lummi, url: "https://lummi.ai", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: One Design, url: "https://one.design", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Shotbase, url: "https://shotbase.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Refs.video, url: "https://refs.video", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Hugeicons, url: "https://hugeicons.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Midjourney, url: "https://midjourney.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: ASCII Magic, url: "https://ascii-magic.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Voyager, url: "https://voyager.so", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Backgrounds Supply freebies, url: "https://backgrounds.supply/freebies", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: SceneAI, url: "https://sceneai.art", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: 21st.dev, url: "https://21st.dev", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Kitbitz, url: "https://kitbitz.art", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: shadcn/ui, url: "https://ui.shadcn.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Anime.js, url: "https://animejs.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Vibeprompts, url: "https://vibeprompts.dev", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Minimal Gallery, url: "https://minimal.gallery", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Glass effects, url: "https://glass.samasante.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Refero styles, url: "https://styles.refero.design", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Mapcn, url: "https://mapcn.dev", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Uiverse, url: "https://uiverse.io", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Gradient buttons, url: "https://gradientbuttons.colorion.co", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Aceternity UI, url: "https://ui.aceternity.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Kinetics, url: "https://kinetics.colorion.co", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: 3D Icons, url: "https://3dicons.co", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Text effects, url: "https://text-effects.colorion.co", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Circle loaders, url: "https://circleloaders.dominikakissi.com", why: "User-supplied design reference; confirm current details and terms before use"}
+      - {name: Apple's Human Interface Guidelines, url: "https://developer.apple.com/design/human-interface-guidelines/", why: "Platform guidance for interface design and accessibility"}
+      - {name: Material Design 3, url: "https://m3.material.io", why: "Google's design system and adaptive interface guidance"}
+      - {name: IBM Carbon Design System, url: "https://carbondesignsystem.com", why: "IBM's design system, including reusable tokens and layout guidance"}

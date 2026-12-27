@@ -2,7 +2,7 @@
 
 ## Implementation status
 
-The original build plan is complete as a local v0.1.0 repository. It contains seven installable packs, 92 skills, 13 agents, 25 copy-ready prompts, six judging rubrics and 196 behavior case fixtures. The work board records local build and compatibility evidence.
+The original build plan is complete as a local v0.1.0 repository. It contains eight installable packs, 117 skills, 13 agents, 26 copy-ready prompts, six judging rubrics and 234 behavior case fixtures. The work board records local build and compatibility evidence.
 
 The project is free to clone and inspect. It adds no paid dependencies, provider API configuration, model-call evals or usage budget. Model behavior is explicitly unmeasured.
 
@@ -11,12 +11,13 @@ The project is free to clone and inspect. It adds no paid dependencies, provider
 | Pack | Skills | Main jobs |
 |---|---:|---|
 | `core` | 8 | Routing, orchestration, handoffs, task tracking, concise output and verification |
-| `developer` | 15 | Codebase orientation, specs, implementation, debugging, testing, reviews and upgrades |
+| `developer` | 37 | Codebase orientation, specs, frontend design, UI research, animations, native UI, shaders, debugging, testing, reviews and upgrades |
 | `field-engineering` | 20 | Discovery, environment checks, integration, pilots, rollout and handover |
 | `architecture` | 11 | System design, APIs, threat models, diagrams, migration and capacity |
 | `principal` | 7 | RFCs, design reviews, technical debt, build vs buy, incidents and golden paths |
 | `ai-engineering` | 21 | Prompts, agents, RAG, MCP, eval design, observability and guardrails |
 | `platform` | 10 | CI/CD, infrastructure, observability, release, rollback and secrets |
+| `cloudflare` | 3 | Cloudflare agent setup, Workers delivery and platform security review |
 
 The core pack contains the 13 role agents. Counts and job mapping are generated in [the catalog](catalog.md) and [the gap map](../research/gap-map.md).
 
@@ -24,13 +25,13 @@ The core pack contains the 13 role agents. Counts and job mapping are generated 
 
 Use the supported legacy plugin manifests and common skill layout for Claude Code and Copilot CLI. Skill metadata follows the [Agent Skills specification](https://agentskills.io/specification). Keep agent frontmatter to the supported shared fields and describe tool limits in role instructions. Agent tool lists are not treated as a cross-tool security boundary.
 
-The local install script copies selected packs into a project's `.github/skills` and `.github/agents`, or `.claude/skills` and `.claude/agents`. The recorded CLI check listed all seven packs in Claude Code 2.1.358 and Copilot CLI 1.0.129. Copilot behavior in the VS Code UI is not verified.
+The local install script copies selected packs into a project's `.github/skills` and `.github/agents`, or `.claude/skills` and `.claude/agents`. The recorded CLI check listed all eight packs in Claude Code 2.1.358 and Copilot CLI 1.0.129. Copilot behavior in the VS Code UI is not verified.
 
 See [Copilot CLI plugin docs](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-plugin-reference), [Copilot custom agent docs](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/create-custom-agents-for-cli), and [Claude subagent docs](https://code.claude.com/docs/en/sub-agents).
 
 ## Source and license decisions
 
-The repository reuses 64 skills from 12 public projects and includes 28 original skills. [The source ledger](../research/sources.yaml) pins commits and records reviewed files; [third-party notices](../THIRD_PARTY_NOTICES.md) retain required license text and explain adaptations. Unlicensed and share-alike material is linked or excluded rather than copied into the MIT packs.
+The repository reuses 84 skills from 14 public projects and includes 33 original skills. [The source ledger](../research/sources.yaml) pins commits and records reviewed files; [third-party notices](../THIRD_PARTY_NOTICES.md) retain required license text and explain adaptations. MIT, Apache-2.0, and CC-BY-4.0 work retains attribution and license notices. Share-alike and unlicensed material is linked or excluded.
 
 ## Free local verification
 

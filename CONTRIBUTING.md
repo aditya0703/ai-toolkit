@@ -24,7 +24,7 @@ mkdir -p .github/workflows && cp tools/ci/validate.yml .github/workflows/
 
 ## Licenses
 
-Copy only MIT or Apache-2.0 work, and check the folder as well as the repo, because some folders have their own license. Link anything else in `research/links.yaml`.
+Copy MIT, Apache-2.0, or CC-BY-4.0 work with the folder-specific notice and attribution retained. Check the folder as well as the repo, because some folders have their own license. Link CC-BY-SA unless the share-alike obligations can be preserved, and link unlicensed work in `research/links.yaml`.
 
 ## What gets rejected
 

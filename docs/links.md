@@ -13,7 +13,7 @@ Good work that is not copied here. Read each project's license before you copy f
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | Use only as a long-tail role coverage catalog. |
 | [anthropics/skills](https://github.com/anthropics/skills) | no license file in reviewed folder | No license file for the reviewed folder, so link only. |
 
-Also reused in part, and worth reading in full: [blader/humanizer](https://github.com/blader/humanizer), [obra/superpowers](https://github.com/obra/superpowers), [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), [dnakhla/fde-kit](https://github.com/dnakhla/fde-kit), [anotb/forward-deployed](https://github.com/anotb/forward-deployed), [shahabajsk/fde-skills](https://github.com/shahabajsk/fde-skills), [suboss87/fdeops](https://github.com/suboss87/fdeops), [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills), [anthropics/skills](https://github.com/anthropics/skills), [github/awesome-copilot](https://github.com/github/awesome-copilot), [wshobson/agents](https://github.com/wshobson/agents), [mattpocock/skills](https://github.com/mattpocock/skills).
+Also reused in part, and worth reading in full: [blader/humanizer](https://github.com/blader/humanizer), [obra/superpowers](https://github.com/obra/superpowers), [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills), [dnakhla/fde-kit](https://github.com/dnakhla/fde-kit), [anotb/forward-deployed](https://github.com/anotb/forward-deployed), [shahabajsk/fde-skills](https://github.com/shahabajsk/fde-skills), [suboss87/fdeops](https://github.com/suboss87/fdeops), [ai-evals-course/evals-skills](https://github.com/ai-evals-course/evals-skills), [anthropics/skills](https://github.com/anthropics/skills), [github/awesome-copilot](https://github.com/github/awesome-copilot), [wshobson/agents](https://github.com/wshobson/agents), [mattpocock/skills](https://github.com/mattpocock/skills), [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), [emilkowalski/skills](https://github.com/emilkowalski/skills), [heydamir/unslop](https://github.com/heydamir/unslop), [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills).
 
 ## Official docs for the tools
 
@@ -41,3 +41,55 @@ Also reused in part, and worth reading in full: [blader/humanizer](https://githu
 | [LLM Evals FAQ](https://hamel.dev/blog/posts/evals-faq/) | Short answers to common eval questions |
 | [Creating an LLM judge](https://hamel.dev/blog/posts/llm-judge/) | The method behind the judge skills |
 | [tau-bench paper](https://arxiv.org/abs/2406.12045) | Where the pass^k reliability measure comes from |
+
+## User-recommended UI design references
+
+| Resource | Use it for |
+|---|---|
+| [HorizonX](https://horizonx.so) | User-supplied design reference; confirm current details and terms before use |
+| [Affect](https://affectui.com) | User-supplied design reference; confirm current details and terms before use |
+| [Arc UI](https://uiarc.dev) | User-supplied design reference; confirm current details and terms before use |
+| [Boardui](https://boardui.com) | User-supplied design reference; confirm current details and terms before use |
+| [Bencho](https://bencho.dev) | User-supplied design reference; confirm current details and terms before use |
+| [Grainient](https://grainient.supply) | User-supplied design reference; confirm current details and terms before use |
+| [transitions](https://transitions.dev) | User-supplied design reference; confirm current details and terms before use |
+| [ThinkUI](https://thinkui.xyz) | User-supplied design reference; confirm current details and terms before use |
+| [Animatix](https://animatix.dev) | User-supplied design reference; confirm current details and terms before use |
+| [Impeccable](https://impeccable.style) | User-supplied design reference; confirm current details and terms before use |
+| [Scrolltide](https://scrolltide.co) | User-supplied design reference; confirm current details and terms before use |
+| [Scrolltide components](https://scrolltide.co/components) | User-supplied design reference; confirm current details and terms before use |
+| [Inspora](https://inspora.design) | User-supplied design reference; confirm current details and terms before use |
+| [60fps.design](https://60fps.design) | User-supplied design reference; confirm current details and terms before use |
+| [Isocons](https://isocons.app) | User-supplied design reference; confirm current details and terms before use |
+| [Component Gallery](https://component.gallery) | User-supplied design reference; confirm current details and terms before use |
+| [Jitter](https://jitter.video) | User-supplied design reference; confirm current details and terms before use |
+| [Gradient Lab](https://backgrounds.supply/gradient-lab) | User-supplied design reference; confirm current details and terms before use |
+| [Lummi](https://lummi.ai) | User-supplied design reference; confirm current details and terms before use |
+| [One Design](https://one.design) | User-supplied design reference; confirm current details and terms before use |
+| [Shotbase](https://shotbase.com) | User-supplied design reference; confirm current details and terms before use |
+| [Refs.video](https://refs.video) | User-supplied design reference; confirm current details and terms before use |
+| [Hugeicons](https://hugeicons.com) | User-supplied design reference; confirm current details and terms before use |
+| [Midjourney](https://midjourney.com) | User-supplied design reference; confirm current details and terms before use |
+| [ASCII Magic](https://ascii-magic.com) | User-supplied design reference; confirm current details and terms before use |
+| [Voyager](https://voyager.so) | User-supplied design reference; confirm current details and terms before use |
+| [Backgrounds Supply freebies](https://backgrounds.supply/freebies) | User-supplied design reference; confirm current details and terms before use |
+| [SceneAI](https://sceneai.art) | User-supplied design reference; confirm current details and terms before use |
+| [21st.dev](https://21st.dev) | User-supplied design reference; confirm current details and terms before use |
+| [Kitbitz](https://kitbitz.art) | User-supplied design reference; confirm current details and terms before use |
+| [shadcn/ui](https://ui.shadcn.com) | User-supplied design reference; confirm current details and terms before use |
+| [Anime.js](https://animejs.com) | User-supplied design reference; confirm current details and terms before use |
+| [Vibeprompts](https://vibeprompts.dev) | User-supplied design reference; confirm current details and terms before use |
+| [Minimal Gallery](https://minimal.gallery) | User-supplied design reference; confirm current details and terms before use |
+| [Glass effects](https://glass.samasante.com) | User-supplied design reference; confirm current details and terms before use |
+| [Refero styles](https://styles.refero.design) | User-supplied design reference; confirm current details and terms before use |
+| [Mapcn](https://mapcn.dev) | User-supplied design reference; confirm current details and terms before use |
+| [Uiverse](https://uiverse.io) | User-supplied design reference; confirm current details and terms before use |
+| [Gradient buttons](https://gradientbuttons.colorion.co) | User-supplied design reference; confirm current details and terms before use |
+| [Aceternity UI](https://ui.aceternity.com) | User-supplied design reference; confirm current details and terms before use |
+| [Kinetics](https://kinetics.colorion.co) | User-supplied design reference; confirm current details and terms before use |
+| [3D Icons](https://3dicons.co) | User-supplied design reference; confirm current details and terms before use |
+| [Text effects](https://text-effects.colorion.co) | User-supplied design reference; confirm current details and terms before use |
+| [Circle loaders](https://circleloaders.dominikakissi.com) | User-supplied design reference; confirm current details and terms before use |
+| [Apple's Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) | Platform guidance for interface design and accessibility |
+| [Material Design 3](https://m3.material.io) | Google's design system and adaptive interface guidance |
+| [IBM Carbon Design System](https://carbondesignsystem.com) | IBM's design system, including reusable tokens and layout guidance |

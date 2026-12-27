@@ -88,9 +88,69 @@ field-engineering:
     fires: ["Three customers in a row needed the same document-matching workaround. How do we turn that into something reusable?"]
     quiet: ["Fix the indentation in this YAML: a:\\n b: 1"]
 developer:
+  animate-expo:
+    fires: ["Build a polished Expo animation for a native sheet and keep motion off the JavaScript thread."]
+    quiet: ["Rename this SQL column from customer_id to client_id."]
+  animation-vocabulary:
+    fires: ["Help me describe the exact feel of this menu entrance without falling back to generic words like smooth or premium."]
+    quiet: ["Write a Docker health check."]
+  apple-design:
+    fires: ["Apply Apple's HIG principles to this iOS web interface and review focus, hierarchy and fluid motion."]
+    quiet: ["Convert this CSV to JSON."]
+  ask-emil:
+    fires: ["I have a UI interaction to ship but don't know which design or animation skills to use. Route me through the right workflow."]
+    quiet: ["Explain the B-tree index in PostgreSQL."]
+  ask-sonner:
+    fires: ["Show me the correct setup and styling recipe for Sonner toasts in this React app."]
+    quiet: ["Reset the git working tree."]
+  break-ui:
+    fires: ["Stress-test this checkout UI with long names, empty states, unusual emails and huge counts."]
+    quiet: ["Write a sorting algorithm in Rust."]
+  choreograph:
+    fires: ["Coordinate a shared layout, staggered list entrance and exit animation without making every element move."]
+    quiet: ["Configure DNS for this domain."]
+  emil-design-eng:
+    fires: ["Build and polish this component, then decide whether each state needs motion and choose the right easing and duration."]
+    quiet: ["Write a README for this CLI."]
+  fix-layout-shift:
+    fires: ["Find and fix every layout shift on mobile and desktop before this page's next release."]
+    quiet: ["Calculate the checksum of this file."]
+  gestures:
+    fires: ["Implement a draggable sheet that tracks the finger, carries release velocity and can be interrupted."]
+    quiet: ["Create a Kubernetes namespace."]
+  improve-animations:
+    fires: ["Review the animation diff and tell me which motion should be removed, interrupted or optimized."]
+    quiet: ["Add a foreign key to this schema."]
+  learn-taste:
+    fires: ["Turn our design corrections from this session into reusable UI rules for future agents."]
+    quiet: ["Export this table as a PDF."]
+  mobile-native:
+    fires: ["Make this mobile web app behave like a native app around safe areas, taps, inputs and 100vh."]
+    quiet: ["Implement binary search."]
+  pick-ui-library:
+    fires: ["Compare UI libraries for this interaction and choose the smallest fit for the stack instead of hand-rolling it."]
+    quiet: ["Describe a hash table."]
+  prototype:
+    fires: ["Prototype several distinct versions of this interaction and give me a switcher to compare them."]
+    quiet: ["Add a timestamp column."]
+  write-swift:
+    fires: ["Implement this native iOS interaction in Swift with the right platform conventions."]
+    quiet: ["Document this REST endpoint."]
   brand-standards:
     fires: ["Apply our brand guide to this landing page and tell me which choices are documented versus inferred."]
     quiet: ["Rename this variable from userName to name."]
+  design-taste-frontend:
+    fires: ["Build a distinctive, responsive landing page for this product. Use these reference sites and our brand rules, then inspect the finished page in a browser."]
+    quiet: ["Fix the syntax error in this Python function: def add(a, b) return a + b"]
+  ui-research:
+    fires: ["Before we build this command menu, research how real products handle keyboard behavior, empty states and motion, then recommend exact values for our app."]
+    quiet: ["Center a div with CSS."]
+  shader-art-coding:
+    fires: ["Create a procedural Shadertoy GLSL shader for an alpine landscape, then bundle and check it."]
+    quiet: ["Rename this React component from Item to ListItem."]
+  unslop:
+    fires: ["Unslop this dashboard and redesign the hierarchy, typography, spacing, copy and visuals until it has a specific product character."]
+    quiet: ["Rename the variable retries to maxAttempts."]
   spec-driven-development:
     fires: ["I want to add team workspaces to our app but it's just an idea so far. Where do we start?"]
     quiet: ["Rename this file from a.txt to b.txt."]

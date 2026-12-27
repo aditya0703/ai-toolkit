@@ -27,7 +27,7 @@ python3 tools/board.py                             # after editing work/tasks/
 ## Rules
 
 - **Change copied skills through the ledger.** If `metadata.source` is a URL, add a `replace` entry in `research/sources.yaml` and import again. A direct edit is lost on the next import. `demo-prep` is the exception, because it was adapted by hand.
-- **Copy only licensed work.** MIT and Apache-2.0 with the notice kept. Link everything else.
+- **Copy licensed work only.** Prefer MIT and Apache-2.0. CC-BY-4.0 may be copied when attribution and the notice are retained. CC-BY-SA requires the share-alike obligations to be honored or remains link-only. Link unlicensed work.
 - **Portable frontmatter only.** Skills: `name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools`. Agents: `name`, `description`, `tools`. The validator enforces this, because other fields break one of the tools.
 - **The description decides whether a skill loads.** Say what it does and when to use it, in words a user would type.
 - **Every skill needs a `fires` and a `quiet` line** in `evals/triggers.yaml`.

@@ -3,13 +3,13 @@
 Agents, skills, prompts and evals for forward deployed engineers, developers, architects and principal engineers. One set of files that works in GitHub Copilot and Claude Code.
 
 - **13 agents** that hand work to each other with evidence
-- **96 skills** in 8 packs: 64 reused from 12 open-source projects, 32 written here
+- **117 skills** in 8 packs: 84 reused from 14 open-source projects, 33 written here
 - **26 prompts** to copy into any model
-- **6 judge prompts and 196 eval cases** to check that it all works
+- **6 judge prompts and 234 eval cases** to check that it all works
 
 [Browse the catalog](docs/catalog.md)
 
-> **Version 0.1.** All seven packs were listed by Claude Code and Copilot CLI in recorded local checks. Model behavior has not been measured. The toolkit adds no paid dependencies or model API calls; its supported checks run locally. See [the eval report](docs/eval-report.md).
+> **Version 0.1.** All eight packs were listed by Claude Code and Copilot CLI in recorded local checks. Model behavior has not been measured. The toolkit adds no paid dependencies or model API calls; its supported checks run locally. See [the eval report](docs/eval-report.md).
 
 ## Install
 

@@ -234,3 +234,7 @@ __marimo__/
 .claude/skills/
 .claude/agents/
 .claude/.ai-toolkit.json
+
+# Skill packages may intentionally ship JavaScript helper directories named lib/.
+!plugins/*/skills/*/scripts/lib/
+!plugins/*/skills/*/scripts/lib/**

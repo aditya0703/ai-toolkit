@@ -144,6 +144,11 @@ def build(data: dict, cache: Path, out: Path) -> list[str]:
             if old not in used:
                 problems.append(f"{source['repo']}: replacement never matched: {old[:70]!r}")
         text = (repo / source["license_file"]).read_text(encoding="utf-8")
+        license_used = set()
+        text = apply(text, source.get("license_replace", []), license_used)
+        for old, _ in source.get("license_replace", []):
+            if old not in license_used:
+                problems.append(f"{source['repo']}: license replacement never matched: {old[:70]!r}")
         (out / "licenses" / license_name(source)).write_text(text, encoding="utf-8")
     (out / "THIRD_PARTY_NOTICES.md").write_text(notices(data), encoding="utf-8")
     return problems

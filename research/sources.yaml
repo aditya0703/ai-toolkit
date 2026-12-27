@@ -296,3 +296,90 @@ sources:
     decision: link
     reason: No license file for the reviewed folder, so link only.
 
+  - repo: Leonxlnx/taste-skill
+    url: https://github.com/Leonxlnx/taste-skill
+    commit: 7de35f0ae302b709f3d3e402d637288bd0298632
+    license: MIT
+    license_file: LICENSE
+    copyright: Copyright (c) 2026 Leonxlnx
+    reviewed_paths: [skills/taste-skill/SKILL.md, tools/pack.mjs, release/v2.6.0/design-taste-frontend-2.6.0.zip, LICENSE]
+    review: Reviewed the portable v2.6.0 package, its source allowlist and MIT license; verified the release archive checksum before import.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 3}
+    decision: adapt
+    reason: Add brief-specific art direction, original/licensed assets, responsive visual review and concrete anti-generic design guidance.
+    changes: "Added a design-inputs reference with user-provided sources and a brief template."
+    manual: [{to: developer/design-taste-frontend, path: release/v2.6.0/design-taste-frontend-2.6.0.zip}]
+
+  - repo: emilkowalski/skills
+    url: https://github.com/emilkowalski/skills
+    commit: 3ee2f065beba5b627beba0217d79d17b9c2a8423
+    license: MIT
+    license_file: LICENSE
+    copyright: Copyright (c) 2026 Emil Kowalski
+    reviewed_paths: [skills/README.md, skills/ui-research/SKILL.md, skills/emil-design-eng/SKILL.md, skills/improve-animations/SKILL.md, README.md, LICENSE]
+    review: Read the full repository overview and representative design, research, and animation workflows; verified the MIT license.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 3}
+    decision: adapt
+    reason: Add the full Emil design-engineering toolkit for UI research, animation, mobile behavior, layout, and UI critique.
+    changes: "Full toolkit copied; frontmatter reduced to portable fields."
+    assets:
+      - {to: developer/animate-expo, path: skills/animate-expo}
+      - {to: developer/animation-vocabulary, path: skills/animation-vocabulary}
+      - {to: developer/apple-design, path: skills/apple-design}
+      - to: developer/ask-emil
+        path: skills/ask-emil
+        description: Route a UI, animation, mobile, or design-engineering request to the right skill or workflow. Use when the user is unsure which of this toolkit's design skills fits their situation.
+      - {to: developer/ask-sonner, path: skills/ask-sonner}
+      - {to: developer/break-ui, path: skills/break-ui}
+      - {to: developer/choreograph, path: skills/choreograph}
+      - {to: developer/emil-design-eng, path: skills/emil-design-eng}
+      - {to: developer/fix-layout-shift, path: skills/fix-layout-shift}
+      - {to: developer/gestures, path: skills/gestures}
+      - {to: developer/improve-animations, path: skills/improve-animations}
+      - to: developer/learn-taste
+        path: skills/learn-taste
+        description: Turn design corrections from a session into reusable rules, reasons and checks in the project. Use at the end of UI work or after repeated design corrections.
+      - {to: developer/mobile-native, path: skills/mobile-native}
+      - to: developer/pick-ui-library
+        path: skills/pick-ui-library
+        description: Pick the smallest suitable library for a frontend interaction. Use when choosing primitives, toasts, drawers, command menus, charts, drag and drop, state or styling tools.
+      - to: developer/prototype
+        path: skills/prototype
+        description: Build multiple genuinely different UI versions behind a live visual picker. Use when the right interaction or visual direction is uncertain and prototypes will expose the tradeoff.
+      - {to: developer/ui-research, path: skills/ui-research}
+      - to: developer/write-swift
+        path: skills/write-swift
+        replace:
+          - ["| Deciding to optimize               | Instruments on a profiled test  | intuition                                 |\n\n", "| Deciding to optimize               | Instruments on a profiled test  | intuition                                 |\n"]
+
+  - repo: heydamir/unslop
+    url: https://github.com/heydamir/unslop
+    commit: 86c7e48a902b3ebab404a79489efdf16ae068773
+    license: CC-BY-4.0
+    license_file: LICENSE
+    copyright: Damir Sokolovsky
+    reviewed_paths: [skills/unslop/SKILL.md, README.md, LICENSE]
+    review: Reviewed the full Unslop skill, scripts, reference assets and CC-BY-4.0 license; copied with attribution.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 3}
+    decision: adapt
+    reason: Copy the complete redesign workflow and reference assets, with source attribution and the CC-BY license retained.
+    changes: "Full toolkit copied; frontmatter reduced to portable fields and attribution retained."
+    replace:
+      - ["marked with \u06dd (U+06DD) and", "marked with a verse-end symbol and"]
+    license_replace:
+      - ["Creative Commons may be contacted at creativecommons.org.\n\n", "Creative Commons may be contacted at creativecommons.org.\n"]
+    assets: [{to: developer/unslop, path: skills/unslop}]
+
+  - repo: gokayfem/shader-skills
+    url: https://github.com/gokayfem/shader-skills
+    commit: 6b5b79a60355a65126fede68501b22306bfc43be
+    license: MIT
+    license_file: LICENSE
+    copyright: Copyright (c) 2026 gokayfem
+    reviewed_paths: [skills/shader-art-coding/SKILL.md, README.md, LICENSE]
+    review: Read the shader authoring and validation workflow, repository overview and MIT license.
+    scores: {fit: 3, instruction_quality: 3, maintenance: 3, license: 3, safety: 3, portability: 3}
+    decision: adapt
+    reason: Add a focused path for original procedural graphics and shader-based visuals with explicit preview and validation.
+    assets: [{to: developer/shader-art-coding, path: skills/shader-art-coding}]
+

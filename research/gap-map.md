@@ -1,6 +1,6 @@
 # Research gap map
 
-Each listed user job has a route through the installed toolkit. `adapt` identifies a licensed upstream skill already in the pack; `write` identifies original toolkit work; `link` points to an external reference. The full inventory of all 92 skills is generated in [`docs/catalog.md`](../docs/catalog.md).
+Each listed user job has a route through the installed toolkit. `adapt` identifies a licensed upstream skill already in the pack; `write` identifies original toolkit work; `link` points to an external reference. The full inventory of all 117 skills is generated in [`docs/catalog.md`](../docs/catalog.md).
 
 | User | Job | Decision | Toolkit path | Useful reference |
 |---|---|---|---|---|
@@ -49,6 +49,6 @@ Each listed user job has a route through the installed toolkit. `adapt` identifi
 
 ## Licensing and reuse
 
-- 64 skills are attributed to 12 pinned source projects; 28 are original. Source, commit, license, changes, and destination paths are recorded in [`research/sources.yaml`](sources.yaml), with full license text in [`licenses/`](../licenses/) and a generated summary in [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
-- All copied material has an explicit MIT or Apache-2.0 source license. Trail of Bits' CC-BY-SA-4.0 catalog and Anthropic's unlicensed doc-coauthoring folder remain links only.
+- 84 skills are attributed to 14 pinned source projects; 33 are original. Source, commit, license, changes, and destination paths are recorded in [`research/sources.yaml`](sources.yaml), with full license text in [`licenses/`](../licenses/) and a generated summary in [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
+- Copied material is MIT, Apache-2.0, or CC-BY-4.0. Attribution and license notices are retained. Share-alike CC-BY-SA material and unlicensed work remain link-only unless their reuse terms can be preserved explicitly.
 - The marketplace, copied skills, generated evaluation cases, local script tests, and real CLI install checks are separate evidence. Model quality and planted-defect reviewer outcomes still await the gated model evals.

@@ -6,7 +6,7 @@ No model API was called. This project has no paid eval configuration, provider k
 
 | Check | Result |
 |---|---|
-| Static validation of every file | Passed: 92 skills, 13 agents, 0 errors, 0 warnings |
+| Static validation of every file | Passed: 117 skills, 13 agents, 0 errors, 0 warnings |
 | Tests for installer, board and validator fixtures | Passed |
 | All 7 packs listed by Claude Code 2.1.358 | Passed in the recorded local CLI check |
 | All 7 packs listed by Copilot CLI 1.0.129 | Passed in the recorded local CLI check |

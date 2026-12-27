@@ -38,14 +38,16 @@
     {
       "name": "developer",
       "source": "./plugins/developer",
-      "description": "Daily engineering: specs, plans, TDD, debugging, refactoring, review, PRs and upgrades.",
+      "description": "Daily engineering: specs, frontend design and research, TDD, debugging, review and upgrades.",
       "version": "0.1.0",
       "license": "MIT",
       "keywords": [
         "tdd",
         "debugging",
         "code-review",
-        "refactoring"
+        "refactoring",
+        "ui-design",
+        "frontend"
       ]
     },
     {
