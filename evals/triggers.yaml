@@ -124,6 +124,9 @@ developer:
   security-and-hardening:
     fires: ["This endpoint takes a filename from the query string and returns the file. Is that safe, and what should I change?"]
     quiet: ["What year was Python first released?"]
+  vibecoder-security-review:
+    fires: ["Give this fast-moving AI-assisted repo a quick OWASP security triage for secrets, auth, debug backdoors, injection and dependencies."]
+    quiet: ["Rename this security variable to make it clearer."]
   acquire-codebase-knowledge:
     fires: ["I just inherited this repo and there are no docs. Map it so I can get up to speed."]
     quiet: ["Add a comment above this line: x = 5"]
