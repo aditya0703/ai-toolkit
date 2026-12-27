@@ -1,0 +1,17 @@
+{
+  "name": "cloudflare",
+  "version": "0.1.0",
+  "description": "Cloudflare agent setup, Workers delivery, and platform security review.",
+  "author": {
+    "name": "aditya0703"
+  },
+  "repository": "https://github.com/aditya0703/ai-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "wrangler",
+    "deployment",
+    "security"
+  ]
+}

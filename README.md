@@ -3,8 +3,8 @@
 Agents, skills, prompts and evals for forward deployed engineers, developers, architects and principal engineers. One set of files that works in GitHub Copilot and Claude Code.
 
 - **13 agents** that hand work to each other with evidence
-- **92 skills** in 7 packs: 64 reused from 12 open-source projects, 28 written here
-- **25 prompts** to copy into any model
+- **96 skills** in 8 packs: 64 reused from 12 open-source projects, 32 written here
+- **26 prompts** to copy into any model
 - **6 judge prompts and 196 eval cases** to check that it all works
 
 [Browse the catalog](docs/catalog.md)
@@ -71,6 +71,7 @@ After publication, Claude Code can use `/plugin marketplace add aditya0703/ai-to
 | `principal` | RFCs, design review, tech debt, build vs buy, golden paths |
 | `ai-engineering` | Prompts, agents, RAG, MCP, evals, guardrails |
 | `platform` | CI/CD, infrastructure, SLOs, release, rollback, secrets |
+| `cloudflare` | Cloudflare agent setup, Workers delivery, and platform security review |
 
 Install only what you need. Every installed skill takes a little of the model's context.
 

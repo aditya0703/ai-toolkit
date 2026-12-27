@@ -88,6 +88,9 @@ field-engineering:
     fires: ["Three customers in a row needed the same document-matching workaround. How do we turn that into something reusable?"]
     quiet: ["Fix the indentation in this YAML: a:\\n b: 1"]
 developer:
+  brand-standards:
+    fires: ["Apply our brand guide to this landing page and tell me which choices are documented versus inferred."]
+    quiet: ["Rename this variable from userName to name."]
   spec-driven-development:
     fires: ["I want to add team workspaces to our app but it's just an idea so far. Where do we start?"]
     quiet: ["Rename this file from a.txt to b.txt."]
@@ -284,3 +287,13 @@ platform:
   secrets-and-access:
     fires: ["Someone committed our production API key to a public repo an hour ago. What now?"]
     quiet: ["Generate a lorem ipsum paragraph."]
+cloudflare:
+  cloudflare-agent-setup:
+    fires: ["Set up Codex with the official Cloudflare skills and MCP server so I can build Workers."]
+    quiet: ["What is Cloudflare's DNS record format?"]
+  cloudflare-workers-delivery:
+    fires: ["Build and deploy this Worker with its Wrangler bindings, local checks, migration order and rollback plan."]
+    quiet: ["Write a JavaScript function that returns a greeting."]
+  cloudflare-security-review:
+    fires: ["Audit this Worker and wrangler config for auth, cache, binding, secret and edge exposure issues."]
+    quiet: ["Explain what a CDN is in one paragraph."]
